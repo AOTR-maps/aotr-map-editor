@@ -1,0 +1,10 @@
+__pycache__/
+/generatore mappe/cache/
+/generatore mappe/cartella gioco.txt
+/mappe create/
+/portatile/
+/python/
+*.zip
+map mp */
+*.map
+*.tmp

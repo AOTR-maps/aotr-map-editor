@@ -1,0 +1,40 @@
+﻿CREA MAPPE PER AGE OF THE RING
+
+COSA SERVE
+Windows a 64 bit e Age of the Ring installato e aggiornato dal launcher.
+Non devi installare altro.
+
+COME SI AVVIA
+1. Estrai tutto lo zip (tasto destro > Estrai tutto), per esempio sul Desktop.
+2. Doppio clic su "Crea Mappe.bat".
+   Se Windows avvisa che il file è sconosciuto, succede perché arriva da
+   internet: Ulteriori informazioni > Esegui comunque.
+3. Si apre una pagina nel browser: è l'editor. Tutto resta sul tuo PC.
+   Lascia aperta la finestra nera mentre lo usi; chiudila quando hai finito.
+   La prima volta ci mette un po' di più, perché legge le mappe del gioco.
+Se il gioco non viene trovato, la finestra nera ti chiede la sua cartella.
+
+COME SI FA UNA MAPPA
+1. Parti da "Mappa casuale", da un modello in "Apri" oppure da "Nuova".
+2. Scegli ambiente, dimensione e simmetria. Con la simmetria ogni cosa che
+   metti si ripete per gli altri giocatori, così lo spazio è uguale per tutti.
+3. Scegli uno strumento a sinistra e clicca sulla mappa.
+   Strade, monti, fiumi e guadi: clicca i punti e finisci con doppio clic.
+   Le strade aprono un varco nei monti, i guadi si attraversano a piedi,
+   i porti si agganciano alla riva.
+   "Seleziona" sposta e modifica, Canc elimina, Ctrl+Z annulla.
+4. Premi "Controlla": rosso = da correggere, giallo = giocabile ma squilibrata.
+5. Premi "Installa nel gioco" e riavvia il gioco.
+
+PER GIOCARLA INSIEME
+Chi crea la mappa preme "Zip per gli amici" e manda lo zip a tutti: dentro
+ci sono le istruzioni. Tutti devono avere gli stessi identici file e la stessa
+versione del gioco, altrimenti la partita si desincronizza. Se la mappa cambia,
+va rimandata. Dai a ogni mappa un nome diverso.
+
+DA SAPERE
+- Le mappe create con l'editor sono ancora da provare bene in partita: prima
+  di una serata fate 5 minuti di prova tutti insieme.
+- Nel launcher l'anteprima delle mappe create resta vuota: è normale.
+- Le mappe finite sono in "mappe create", i progetti da riaprire in
+  "generatore mappe\progetti".
